@@ -1,0 +1,104 @@
+{
+  "questdata": [
+    {
+      "questName": "The First Step",
+      "xpGained": 100,
+      "rewardCoins": 50
+    },
+    {
+      "questName": "Shadows of the Forest",
+      "xpGained": 250,
+      "rewardCoins": 120
+    },
+    {
+      "questName": "The Bandit's Den",
+      "xpGained": 400,
+      "rewardCoins": 200
+    },
+    {
+      "questName": "Lost Artifact of Dawnkeep",
+      "xpGained": 600,
+      "rewardCoins": 350
+    },
+    {
+      "questName": "Curse of the Hollow King",
+      "xpGained": 800,
+      "rewardCoins": 500
+    },
+    {
+      "questName": "Tides of War",
+      "xpGained": 950,
+      "rewardCoins": 600
+    },
+    {
+      "questName": "The Merchant's Debt",
+      "xpGained": 300,
+      "rewardCoins": 180
+    },
+    {
+      "questName": "Ruins of Ashenvale",
+      "xpGained": 1100,
+      "rewardCoins": 750
+    },
+    {
+      "questName": "Trial of the Iron Guard",
+      "xpGained": 1300,
+      "rewardCoins": 900
+    },
+    {
+      "questName": "The Dragon's Whisper",
+      "xpGained": 1500,
+      "rewardCoins": 1100
+    },
+    {
+      "questName": "Secrets of the Sunken City",
+      "xpGained": 1750,
+      "rewardCoins": 1300
+    },
+    {
+      "questName": "A Farmer's Plea",
+      "xpGained": 150,
+      "rewardCoins": 80
+    },
+    {
+      "questName": "The Alchemist's Request",
+      "xpGained": 450,
+      "rewardCoins": 270
+    },
+    {
+      "questName": "Blood Moon Rising",
+      "xpGained": 2000,
+      "rewardCoins": 1500
+    },
+    {
+      "questName": "The Forgotten Tomb",
+      "xpGained": 700,
+      "rewardCoins": 420
+    },
+    {
+      "questName": "Wolves at the Gate",
+      "xpGained": 550,
+      "rewardCoins": 310
+    },
+    {
+      "questName": "Heir to the Throne",
+      "xpGained": 2500,
+      "rewardCoins": 2000
+    },
+    {
+      "questName": "The Pirate's Treasure",
+      "xpGained": 1200,
+      "rewardCoins": 850
+    },
+    {
+      "questName": "Echoes of the Ancients",
+      "xpGained": 3000,
+      "rewardCoins": 2500
+    },
+    {
+      "questName": "End of Days",
+      "xpGained": 5000,
+      "rewardCoins": 4000
+    }
+  ]
+}
